@@ -1,7 +1,7 @@
 > [Wiki](Home) ▸ [[Modules]] ▸ **Restore Last Location**
 
 <a name="Restore Last Location"></a>
-# Restore Last Location
+## Overview
 
 Command which restores last opened item in Content Editor.
 Forget this feeling when you come back from your lunch and suddenly opened tab with **CE** changes to login screen.

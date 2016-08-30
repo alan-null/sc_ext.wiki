@@ -1,7 +1,7 @@
 > [Wiki](Home) ▸ [[Modules]] ▸ **Section Switches**
 
 <a name="Section Switches"></a>
-# Section Switches
+## Overview
 
 Easily open/close all item sections with just one click
 

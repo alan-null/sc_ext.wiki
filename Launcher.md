@@ -1,7 +1,7 @@
 > [Wiki](Home) ▸ [[Modules]] ▸ **Launcher**
 
 <a name="Launcher"></a>
-# Launcher
+## Overview
 
 With **Launcher** you can easily navigate to various locations. Launcher is available always in Sitecore context.
 

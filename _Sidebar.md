@@ -9,3 +9,9 @@
 - [Launcher](Launcher)
   - [[Commands]]
 - [Section Switches](Section Switches)
+
+### [Contributing](Contributing)
+- [How to Contribute](https://github.com/alan-null/sc_ext/blob/master/.github/CONTRIBUTING.md)
+- [Code Organization](Code Organization)
+- [Build Process](Build Process)
+- [Coding Guidelines](Coding Guidelines)

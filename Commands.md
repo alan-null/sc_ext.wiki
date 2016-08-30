@@ -1,7 +1,7 @@
 > [Wiki](Home) ▸ [[Modules]] ▸ [[Launcher]] ▸ **Commands**
 
 <a name="Commands"></a>
-# Commands
+## Available commands
 - [AdminShortcuts](Commands#AdminShortcuts )
 - [ContentEditorRibbon](Commands#ContentEditorRibbon )
 - [LaunchPadCommandsProvider](Commands#LaunchPadCommandsProvider )

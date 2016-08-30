@@ -1,7 +1,8 @@
 > [Wiki](Home) ▸ **Modules**
 
 <a name="Modules"></a>
-# Modules
+## Sitecore Extensions Modules
+
 Sitecore Extensions is build from small pieces called modules. 
 Each module is independent and can introduce its own functionality.
 
