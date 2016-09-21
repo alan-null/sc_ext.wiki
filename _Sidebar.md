@@ -9,6 +9,13 @@
 - [Launcher](Launcher)
   - [[Commands]]
 - [Section Switches](Section Switches)
+- [Treelist Field](Treelist Field)
+- [Field Inspector](Field Inspector)
+- [Toggle Ribbon](Toggle Ribbon)
+- [Database Selector](Database Selector)
+- [Go To Datasource](Go To Datasource)
+- [Tree Scope](Tree Scope)
+- [Tree Auto Expand](Tree Auto Expand)
 
 ### [Contributing](Contributing)
 - [How to Contribute](https://github.com/alan-null/sc_ext/blob/master/.github/CONTRIBUTING.md)

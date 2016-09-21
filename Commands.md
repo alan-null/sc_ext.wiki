@@ -15,22 +15,31 @@
 | Cache.aspx |  Caches overview. |
 | DB Browser.aspx |  The interface for various item manipulations. |
 | Database Cleanup.aspx |  Perform various cleanup operations on specific databases. |
+| Dependency Injection Configuration.aspx      |   Shows the configured services. For detailed information use details=1 query.    |
 | EventQueue Statistics.aspx |  Overview of the EventQueue processing. |
 | Fill DB - Sitecore Item Generator.aspx |  Fill the specific database with dummy items. |
+| Install a language.aspx      |   Install a new language for your content in Sitecore.    |
 | Jobs Viewer.aspx |  Overview of jobs execution. |
 | Ling Scratch Pad.aspx |  Execute custom search code. |
+| Logs.aspx        |   Choose log file type to open        |
+| Media Hash Generator.aspx        |   Lets you generate hash values for dynamic image scaling URLs        |
 | Package Item.aspx |  Package specific items with their dependencies. |
+| Path Analyzer Utilities.aspx     |   Configure the Path Analyzer     |
 | Pipeline Profiler.aspx |  Pipelines execution timings. |
 | PublishQueue statistics.aspx |  Overview of the PublishQueue processing. |
 | Raw Search.aspx |  Search for the specific string in database or on the file system. |
+| Rebuild Key Behavior Cache.aspx      |       Rebuild the Key Behavior Cache      |
+| Rebuild Reporting Database.aspx      |   Rebuild the Reporting database      |
+| Redeploy Marketing Data.aspx     |   Redeploy segments and maps for the Path Analyzer and Experience Analytics       |
 | Remove Broken Links.aspx |  Remove broken links from the specific database. |
+| Rendering statistics.aspx |  Overview of renderings performance |
 | Restore Item.aspx |  Restore items from archive. |
 | Security Tools.aspx |  Various login and user management features. |
 | Serialization.aspx |  Serialize and revert databases |
 | Set Application Center Endpoint.aspx |  Change Application Center endpoint address |
 | Show Config.aspx |  Merge configuration files. |
+| Sitecore Support Package Generator.aspx      |   Sending such package to Sitecore Support reduces the time it takes to diagnose and resolve Sitecore issues.     |
 | Sql Shell.aspx |  Execute sql sripts using the specific connection strings. |
-| Rendering statistics.aspx |  Overview of renderings performance |
 | Unlock Admin.aspx |  Unlock Admin user. |
 | Update Installation Wizard.aspx |  Install Sitecore updates. |
 | User Info.aspx |  Logged in user details. |

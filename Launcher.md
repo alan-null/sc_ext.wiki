@@ -7,14 +7,40 @@ With **Launcher** you can easily navigate to various locations. Launcher is avai
 
 You can call Launcher dialog using following keys combination **`Ctrl + Space`**
 
-![Launcher demo](https://alan-null.github.io/images/posts/sc-ext-1.0.0/launcher1.gif)
+<a href="https://alan-null.github.io/images/posts/sc-ext-1.0.0/launcher1.gif">
+    ![Launcher demo](https://alan-null.github.io/images/posts/sc-ext-1.0.0/launcher1.gif)
+</a>
 
 You can feel the great power of **Launcher** when you are using it in Content Editor. 
 Forget about jumping from one tab to another. Use intelligent *fuzzy* search engine and execute any command from the *Ribbon*.  
 
-![Launcher in Content Editor](https://alan-null.github.io/images/posts/sc-ext-1.0.0/launcher2.gif)
+<a href="https://alan-null.github.io/images/posts/sc-ext-1.0.0/launcher2.gif">
+    ![Launcher in Content Editor](https://alan-null.github.io/images/posts/sc-ext-1.0.0/launcher2.gif)
+</a>
 
 
 > **Information:** 
 Each command defines whether it can be executed or not. 
 So on particular page you will see only those commands that can be successfully invoked.
+
+## Modes
+**Launcher** can work with two different modes: command and search.
+
+### Command modes
+This is default mode. You can invoke commands that are all available in the current context.
+
+### Search mode
+If you type # at the beginning you will switch Launcher into instant search mode. 
+With hash at the beginning you can search through all Sitecore content. Like Sitecore instant search it also accept item ID.
+
+<a href="/images/posts/sc-ext-3.0.0/instantSearch.gif">
+    ![Instant Search](https://alan-null.github.io/images/posts/sc-ext-3.0.0/instantSearch.gif)
+</a>
+
+
+## Last used commands
+
+Very often I use only few commands in a short period of time. That’s why I decided to expose all previously used commmands immediately after Launcher appears.
+<a href="/images/posts/sc-ext-3.0.0/lastUsedCommands.gif">
+    ![Instant Search](https://alan-null.github.io/images/posts/sc-ext-3.0.0/lastUsedCommands.gif)
+</a>

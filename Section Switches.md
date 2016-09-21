@@ -5,7 +5,9 @@
 
 Easily open/close all item sections with just one click
 
-![Section Switches demo](https://alan-null.github.io/images/posts/sc-ext-1.0.0/section_switches.gif)
+<a href="https://alan-null.github.io/images/posts/sc-ext-1.0.0/section_switches.gif">
+    ![Section Switches demo](https://alan-null.github.io/images/posts/sc-ext-1.0.0/section_switches.gif)
+</a>
 
 
 ## Launcher commands
