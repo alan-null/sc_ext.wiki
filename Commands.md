@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ [[Modules]] ▸ [[Launcher]] ▸ **Commands**
+> [[Wiki|Home]] ▸ [[Modules]] ▸ [[Launcher]] ▸ **Commands**
 
 <a name="Commands"></a>
 ## Available commands
@@ -9,7 +9,7 @@
 
 ### <a name="AdminShortcuts" href="Commands#AdminShortcuts">#</a> AdminShortcuts  [↑](#Commands)
 
-|  Name    |  Description  |  
+|  Name    |  Description  |
 |:----------|:-------------|
 | Administration Tools.aspx |  List of all administrative tools |
 | Cache.aspx |  Caches overview. |
@@ -46,7 +46,7 @@
 
 ### <a name="ContentEditorRibbon" href="Commands#ContentEditorRibbon">#</a> <b>ContentEditorRibbon</b>  [↑](#Commands)
 
-|  Name    |  Description  |  
+|  Name    |  Description  |
 |:----------|:-------------|
 | **Home** |
 | Save |  Save any changes. (Ctrl+S) |
@@ -162,7 +162,7 @@
 | Re-Index Tree |  Rebuild the index for this item and its desendants. |
 
 ### <a name="LaunchPadCommandsProvider" href="Commands#LaunchPadCommandsProvider">#</a> <b>LaunchPadCommandsProvider</b>  [↑](#Commands)
-|  Name    |  Description  |  
+|  Name    |  Description  |
 |:----------|:-------------|
 | Experience Analytics | View a selection of dashboards and reports that enable you to get an overview of the patterns and trends in your experience data |
 | Experience Profile | Complete insight into your customers experiences |
@@ -189,7 +189,7 @@
 
 
 ### <a name="SitecoreApplicationsCommandsProvider" href="Commands#SitecoreApplicationsCommandsProvider">#</a> <b>SitecoreApplicationsCommandsProvider</b>  [↑](#Commands)
-|  Name    |  Description  |  
+|  Name    |  Description  |
 |:----------|:-------------|
 | About | License Details |
 | Access Viewer | Get an overview of the access rights assigned to each account for each item in the content tree |

@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ [[Contributing]] ▸ **Coding Guidelines**
+> [[Wiki|Home]] ▸ [[Contributing]] ▸ **Coding Guidelines**
 
 <a name="Coding Guidelines"></a>
 ## Introduction

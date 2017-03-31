@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ [[Modules]] ▸ **Launcher**
+> [[Wiki|Home]] ▸ [[Modules]] ▸ **Launcher**
 
 <a name="Launcher"></a>
 ## Overview
@@ -7,20 +7,19 @@ With **Launcher** you can easily navigate to various locations. Launcher is avai
 
 You can call Launcher dialog using following keys combination **`Ctrl + Space`**
 
-<a href="https://alan-null.github.io/images/posts/sc-ext-1.0.0/launcher1.gif">
-    ![Launcher demo](https://alan-null.github.io/images/posts/sc-ext-1.0.0/launcher1.gif)
-</a>
+[![Launcher demo](https://alan-null.github.io/images/posts/sc-ext-1.0.0/launcher1.gif)][ref]
 
-You can feel the great power of **Launcher** when you are using it in Content Editor. 
-Forget about jumping from one tab to another. Use intelligent *fuzzy* search engine and execute any command from the *Ribbon*.  
+[ref]: https://alan-null.github.io/images/posts/sc-ext-1.0.0/launcher1.gif
 
-<a href="https://alan-null.github.io/images/posts/sc-ext-1.0.0/launcher2.gif">
-    ![Launcher in Content Editor](https://alan-null.github.io/images/posts/sc-ext-1.0.0/launcher2.gif)
-</a>
+You can feel the great power of **Launcher** when you are using it in Content Editor.
+Forget about jumping from one tab to another. Use intelligent *fuzzy* search engine and execute any command from the *Ribbon*.
 
+[![Launcher in Content Editor](https://alan-null.github.io/images/posts/sc-ext-1.0.0/launcher2.gif)][ref2]
 
-> **Information:** 
-Each command defines whether it can be executed or not. 
+[ref2]: https://alan-null.github.io/images/posts/sc-ext-1.0.0/launcher2.gif
+
+> **Information:**
+Each command defines whether it can be executed or not.
 So on particular page you will see only those commands that can be successfully invoked.
 
 ## Modes
@@ -30,7 +29,7 @@ So on particular page you will see only those commands that can be successfully 
 This is default mode. You can invoke commands that are all available in the current context.
 
 ### Search mode
-If you type # at the beginning you will switch Launcher into instant search mode. 
+If you type # at the beginning you will switch Launcher into instant search mode.
 With hash at the beginning you can search through all Sitecore content. Like Sitecore instant search it also accept item ID.
 
 <a href="/images/posts/sc-ext-3.0.0/instantSearch.gif">

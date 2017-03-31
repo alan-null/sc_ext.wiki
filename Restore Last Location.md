@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ [[Modules]] ▸ **Restore Last Location**
+> [[Wiki|Home]] ▸ [[Modules]] ▸ **Restore Last Location**
 
 <a name="Restore Last Location"></a>
 ## Overview
@@ -6,15 +6,15 @@
 Command which restores last opened item in Content Editor.
 Forget this feeling when you come back from your lunch and suddenly opened tab with **CE** changes to login screen.
 
-<a href="https://alan-null.github.io/images/posts/sc-ext-2.0.0/restore_last_opened_item.gif">
-    ![Restore Last Location demo](https://alan-null.github.io/images/posts/sc-ext-2.0.0/restore_last_opened_item.gif)
-</a>
+[![Restore Last Location demo](https://alan-null.github.io/images/posts/sc-ext-2.0.0/restore_last_opened_item.gif)][ref]
+
+[ref]: https://alan-null.github.io/images/posts/sc-ext-2.0.0/restore_last_opened_item.gif
 
 ## Launcher commands
 
 **Restore Last Location** module provides following launcher commands:
 
-|  Name    |  Description  |  
+|  Name    |  Description  |
 |:----------|:-------------|
 | Restore Last Opened Item |  Restores last opened item in Content Editor |
 

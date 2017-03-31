@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ [[Contributing]] ▸ **Build Process**
+> [[Wiki|Home]] ▸ [[Contributing]] ▸ **Build Process**
 
 <a name="Build Process"></a>
 ## Introduction
@@ -41,18 +41,18 @@ Depending on that value, build error handling behaviour will vary:
 
 `typescript_all` cleanup project folder and invoke all `typescript` tasks
 
-Each micro project contains one task. Invoked tasks: 
+Each micro project contains one task. Invoked tasks:
 
-* `typescript_sc_ext` 
-* `typescript_chrome` 
-* `typescript_options` 
+* `typescript_sc_ext`
+* `typescript_chrome`
+* `typescript_options`
 * `typescript_common`
 
 Learn more about micro projects [here](Code Organization).
 
 
 As a part of `typescript` task tslinting pipe processing is performed.
-After that you can see report about code styling issues. 
+After that you can see report about code styling issues.
 Learn more about code styling in [**coding guidelines**](Coding Guidelines) article
 
 
@@ -61,11 +61,11 @@ Learn more about code styling in [**coding guidelines**](Coding Guidelines) arti
 #### publish_all
 `publish_all` invoke all `publish` tasks
 
-Each micro project contains one task. Invoked tasks: 
+Each micro project contains one task. Invoked tasks:
 
-* `publish_sc_ext` 
-* `publish_chrome` 
-* `publish_options` 
+* `publish_sc_ext`
+* `publish_chrome`
+* `publish_options`
 * `publish_options_libs`
 * `publish_common`
 
@@ -75,7 +75,7 @@ Learn more about micro projects [here](Code Organization).
 #### sass_all
 `sass_all` invoke all `sass` tasks
 
-Each micro project contains one task (if applicable). Invoked tasks: 
+Each micro project contains one task (if applicable). Invoked tasks:
 
 * `sass_sc_ext`
 * `sass_popup`
@@ -87,7 +87,7 @@ Learn more about micro projects [here](Code Organization).
 
 `chromeManifest` edit `manifest.json` file  on the fly and copy it to the output directory.
 
-During editing unneccessary dev entries are removed.   
+During editing unneccessary dev entries are removed.
 
 
 
