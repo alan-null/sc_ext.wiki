@@ -32,9 +32,9 @@ This is default mode. You can invoke commands that are all available in the curr
 If you type # at the beginning you will switch Launcher into instant search mode.
 With hash at the beginning you can search through all Sitecore content. Like Sitecore instant search it also accept item ID.
 
-<a href="/images/posts/sc-ext-3.0.0/instantSearch.gif">
-    ![Instant Search](https://alan-null.github.io/images/posts/sc-ext-3.0.0/instantSearch.gif)
-</a>
+[![Instant Search](https://alan-null.github.io/images/posts/sc-ext-3.0.0/instantSearch.gif)][ref3]
+
+[ref3]: https://alan-null.github.io/images/posts/sc-ext-3.0.0/instantSearch.gif
 
 
 ## Last used commands
