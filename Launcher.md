@@ -28,6 +28,9 @@ So on particular page you will see only those commands that can be successfully 
 ### Command modes
 This is default mode. You can invoke commands that are all available in the current context.
 
+> **Information:**
+By default each navigation command will be opened in your current window. If you want to open command in new tab, use `Ctrl + Enter` when executing command from Launcher.
+
 ### Search mode
 If you type # at the beginning you will switch Launcher into instant search mode.
 With hash at the beginning you can search through all Sitecore content. Like Sitecore instant search it also accept item ID.
