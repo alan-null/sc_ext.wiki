@@ -6,6 +6,7 @@
 - [ContentEditorRibbon](Commands#ContentEditorRibbon )
 - [LaunchPadCommandsProvider](Commands#LaunchPadCommandsProvider )
 - [SitecoreApplicationsCommandsProvider](Commands#SitecoreApplicationsCommandsProvider)
+- [ShellCommandsProvider](Commands#ShellCommandsProvider)
 
 ### <a name="AdminShortcuts" href="Commands#AdminShortcuts">#</a> AdminShortcuts  [↑](#Commands)
 
@@ -191,7 +192,7 @@
 ### <a name="SitecoreApplicationsCommandsProvider" href="Commands#SitecoreApplicationsCommandsProvider">#</a> <b>SitecoreApplicationsCommandsProvider</b>  [↑](#Commands)
 |  Name    |  Description  |
 |:----------|:-------------|
-| About | License Details |
+| License Details | About License Details |
 | Access Viewer | Get an overview of the access rights assigned to each account for each item in the content tree |
 | Archive | See archived items |
 | Content Editor | Manage your website content. |
@@ -215,3 +216,28 @@
 | Template Manager | Create new templates. |
 | User manager | Create and manage the users that have access to the system |
 | Workbox | Displays information about the items in a workflow such as editing history or the number of items that you can find in each workflow state |
+
+
+### <a name="ShellCommandsProvider" href="Commands#ShellCommandsProvider">#</a> <b>ShellCommandsProvider</b>  [↑](#Commands)
+|  Name    |  Description  |
+|:----------|:-------------|
+| Analytics - Reports | Experience Analytics reports |
+| Analytics - Status Information | An overview of your servers and their current status. |
+| Export Languages | Select the languages that you want to export. |
+| Import Languages | Enter the language file name of the language that you want to import |
+| Scan for Untranslated Fields | Select the languages that you want to scan for untranslated fields. |
+| Change Region and Language Options | Select your preferred number and date format and the application language |
+| Change personal/user Information | Change your personal information |
+| Change wallpaper | Select a desktop background. |
+| Content Carousel | Presents content items as a carousel |
+| Customize My Toolbar | Add or remove commands from My Toolbar. |
+| User Options | Application Options |
+| Add a new language | Choose a predefined language code or enter a language identifier and a country/region code for the new language. |
+| Delete a Language | Select the languages that you want to delete. |
+| Database Usage | Database usage stastistics |
+| Rebuild Link Databases | Rebuild Link Databases |
+| License Details | Show license details window |
+| Licenses | Show installed licenses |
+| Indexing Manager (rebuild serach index) | Select the search indexes that you want to rebuild. |
+| Generate the Solr schema | Generate the Solr Schema.xml file |
+| Deploy marketing definitions | Deploy marketing definitions |
