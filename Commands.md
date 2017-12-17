@@ -4,6 +4,7 @@
 ## Available commands
 - [AdminShortcuts](Commands#AdminShortcuts )
 - [ContentEditorRibbon](Commands#ContentEditorRibbon )
+- [ContentEditor](Commands#ContentEditor )
 - [LaunchPadCommandsProvider](Commands#LaunchPadCommandsProvider )
 - [SitecoreApplicationsCommandsProvider](Commands#SitecoreApplicationsCommandsProvider)
 - [ShellCommandsProvider](Commands#ShellCommandsProvider)
@@ -161,6 +162,28 @@
 | Revert database |  Revert the database from the file system |
 | Rebuild all |  Rebuild all the indexes. |
 | Re-Index Tree |  Rebuild the index for this item and its desendants. |
+
+### <a name="ContentEditor" href="Commands#ContentEditor">#</a> <b>ContentEditor</b>  [↑](#Commands)
+|  Name    |  Description  |
+|:----------|:-------------|
+| Unclone | Unclone current item and all children |
+| Unclone item | Unclone single item |
+| New folder | Create new Common/Folder |
+| Assign Security Rights | Edit permissions for the selected item |
+| Remove language | Remove every version of the item in the current language. |
+| Select icon | Select the new icon that you want to assign to the selected item |
+| Select language | Select the language that you want |
+| Custom Editors | Select the custom editors for the current item. |
+| Set Initial Workflow | Select the workflow that you want to use |
+| Reset default workflow | Set the initial workflow to none |
+| Change ownership (set owner) | Change the owner of the item. |
+| Sort order of subitems (subitems sorting) | Select the criteria for how the subitems must be sorted |
+| Transfer item to database | Move an Item to Another Database |
+| Upload Files | Upload files to a media library |
+| Reset Masters (insert options) | Reset the insert options to those defined in the template |
+| New media folder | Create new Media/Media folder |
+| Download media | Download attached media file |
+| View media | View attached media file |
 
 ### <a name="LaunchPadCommandsProvider" href="Commands#LaunchPadCommandsProvider">#</a> <b>LaunchPadCommandsProvider</b>  [↑](#Commands)
 |  Name    |  Description  |
