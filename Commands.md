@@ -16,6 +16,7 @@
 | Administration Tools.aspx |  List of all administrative tools |
 | Cache.aspx |  Caches overview. |
 | DB Browser.aspx |  The interface for various item manipulations. |
+| DB Browser.aspx?id=CurrentItem |  Opens DB Browser.aspx and navigates to current item |
 | Database Cleanup.aspx |  Perform various cleanup operations on specific databases. |
 | Dependency Injection Configuration.aspx      |   Shows the configured services. For detailed information use details=1 query.    |
 | EventQueue Statistics.aspx |  Overview of the EventQueue processing. |
@@ -184,6 +185,7 @@
 | New media folder | Create new Media/Media folder |
 | Download media | Download attached media file |
 | View media | View attached media file |
+| Deep link | Stores url to the current item into clipboard |
 
 ### <a name="LaunchPadCommandsProvider" href="Commands#LaunchPadCommandsProvider">#</a> <b>LaunchPadCommandsProvider</b>  [↑](#Commands)
 |  Name    |  Description  |
