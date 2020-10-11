@@ -16,6 +16,7 @@
 - [[Go To Datasource|Go To Datasource]]
 - [[Tree Scope|Tree Scope]]
 - [[Tree Auto Expand|Tree Auto Expand]]
+- [[Add Here|Add Here]]
 
 ### [[Contributing|Contributing]]
 - [[How to Contribute|https://github.com/alan-null/sc_ext/blob/master/.github/CONTRIBUTING.md]]

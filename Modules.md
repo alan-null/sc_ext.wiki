@@ -21,3 +21,4 @@ List of all available modules:
 - [[Go To Datasource|Go To Datasource]]
 - [[Tree Scope|Tree Scope]]
 - [[Tree Auto Expand|Tree Auto Expand]]
+- [[Add Here|Add Here]]
