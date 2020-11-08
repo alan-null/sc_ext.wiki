@@ -17,6 +17,7 @@
 - [[Tree Scope|Tree Scope]]
 - [[Tree Auto Expand|Tree Auto Expand]]
 - [[Add Here|Add Here]]
+- [[Empty Placeholder|Empty Placeholder]]
 
 ### [[Contributing|Contributing]]
 - [[How to Contribute|https://github.com/alan-null/sc_ext/blob/master/.github/CONTRIBUTING.md]]

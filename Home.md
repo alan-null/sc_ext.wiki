@@ -20,3 +20,5 @@ This great toolkit will make your live much easier. Productivity growth guarante
 - [[Go To Datasource|Go To Datasource]]
 - [[Tree Scope|Tree Scope]]
 - [[Tree Auto Expand|Tree Auto Expand]]
+- [[Add Here|Add Here]]
+- [[Empty Placeholder|Empty Placeholder]]
