@@ -22,3 +22,5 @@ List of all available modules:
 - [[Tree Scope|Tree Scope]]
 - [[Tree Auto Expand|Tree Auto Expand]]
 - [[Add Here|Add Here]]
+- [[Empty Placeholder|Empty Placeholder]]
+- [[Header QuickInfo Extender|Header QuickInfo Extender]]

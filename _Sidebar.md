@@ -18,6 +18,7 @@
 - [[Tree Auto Expand|Tree Auto Expand]]
 - [[Add Here|Add Here]]
 - [[Empty Placeholder|Empty Placeholder]]
+- [[Header QuickInfo Extender|Header QuickInfo Extender]]
 
 ### [[Contributing|Contributing]]
 - [[How to Contribute|https://github.com/alan-null/sc_ext/blob/master/.github/CONTRIBUTING.md]]
