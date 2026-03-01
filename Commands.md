@@ -79,7 +79,7 @@
 | Organize                   | Organize favorites                                                                         |
 | Search                     | Open the Search application. (Ctrl+Shift+F)                                                |
 | **Review**                 |
-| Spellcheck                 | Run the spellcheck on all text and HTML fields in th selected item.                        |
+| Spellcheck                 | Run the spellcheck on all text and HTML fields in the selected item.                       |
 | Validate Markup            | Send all HTML fields to the W3C HTML Validator.                                            |
 | Validation                 | View the validation results. (F7)                                                          |
 | My items                   | View the items you have locked.                                                            |
@@ -102,7 +102,7 @@
 | Experience Editor          | Start the Experience Editor.                                                               |
 | Preview                    | Start the Preview mode.                                                                    |
 | Publishing viewer          | View the publishing dates of each version.                                                 |
-| Messages                   | Create, edit, and post a message on a target ntwork.                                       |
+| Messages                   | Create, edit, and post a message on a target network.                                      |
 | **Versions**               |
 | Reset Fields               | Reset the field values.                                                                    |
 | Add Version                | Add a version of the selected item.                                                        |
@@ -116,7 +116,7 @@
 | Tree node style            | Define the appearance in the content tree.                                                 |
 | Contextual tab             | Specify a contextual tab in the ribbon.                                                    |
 | Context menu               | Specify the context menu.                                                                  |
-| Bucket                     | Convert this item into an ite bucket. (Ctrl+Shift+B)                                       |
+| Bucket                     | Convert this item into an item bucket. (Ctrl+Shift+B)                                      |
 | Revert                     | Revert this item bucket to a normal folder. (Ctrl+Shift+D)                                 |
 | Sync                       | Synchronize this item bucket. (Ctrl+Shift+U)                                               |
 | Bucketable:Current item    | Allow the current item to be stored as an unstructured item in an item bucket.             |
@@ -128,8 +128,8 @@
 | Hide Item                  | Mark the item as hidden or visible.                                                        |
 | Protect Item               | Protect or unprotect the item from changes. (Ctrl+Shift+Alt+L)                             |
 | **Presentation**           |
-| Layout Details             | View and edit the layout details for the selected tem.                                     |
-| Reset Layout               | Reset the layout details to the settings defined n the template level.                     |
+| Layout Details             | View and edit the layout details for the selected item.                                    |
+| Reset Layout               | Reset the layout details to the settings defined on the template level.                    |
 | Preview                    | Preview of the selected item presentation.                                                 |
 | Screenshots                | Take screenshots of your webpages.                                                         |
 | Aliases                    | Assign URL aliases.                                                                        |
@@ -164,7 +164,7 @@
 | Update database            | Update the database from the file system. Not removing local modifications                 |
 | Revert database            | Revert the database from the file system                                                   |
 | Rebuild all                | Rebuild all the indexes.                                                                   |
-| Re-Index Tree              | Rebuild the index for this item and its desendants.                                        |
+| Re-Index Tree              | Rebuild the index for this item and its descendants.                                       |
 
 ### <a name="ContentEditor" href="Commands#ContentEditor">#</a> <b>ContentEditor</b>  [↑](#Commands)
 | Name                                      | Description                                                      |
@@ -202,7 +202,7 @@
 | Marketing Control Panel      | Create outcome types and definitions                                                                                                       |
 | Content Editor               | Manage and edit all the content on your website                                                                                            |
 | Experience Editor            | Make changes to items directly on the page                                                                                                 |
-| Media Library                | The Media Library contains all you media items, such as images, documents, videos, and audio files                                         |
+| Media Library                | The Media Library contains all your media items, such as images, documents, videos, and audio files                                        |
 | Workbox                      | Displays information about the items in a workflow such as editing history or the number of items that you can find in each workflow state |
 | Recycle Bin                  | Restore deleted items or remove them from Sitecore completely.                                                                             |
 | Control Panel                | Manage your Sitecore instance.                                                                                                             |

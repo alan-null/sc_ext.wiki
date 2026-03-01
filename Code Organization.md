@@ -9,14 +9,14 @@ We can divide project into 3 micro projects:
 * options
 * sc-ext
 
-Each project have own micro structure (images, styles, code).
+Each project has its own micro structure (images, styles, code).
 
 
 ## Projects
 
 ### chrome
 Contains chrome specific files. Those files are a core of chrome extension.
-You can find here logic for changing icon, badge and main `contentscript.ts` that injects ale **sc-ext** project files into a page.
+You can find here logic for changing icon, badge and main `contentscript.ts` that injects all **sc-ext** project files into a page.
 
 ### options
 This project is used to maintain options page, where you can manipulate extension settings.

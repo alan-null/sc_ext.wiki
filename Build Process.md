@@ -3,7 +3,7 @@
 <a name="Build Process"></a>
 ## Introduction
 
-This document explains how build process look like.
+This document explains how the build process looks.
 
 ## Build commands
 
@@ -87,10 +87,10 @@ Learn more about micro projects [here](Code Organization).
 
 `chromeManifest` edit `manifest.json` file  on the fly and copy it to the output directory.
 
-During editing unneccessary dev entries are removed.
+During editing unnecessary dev entries are removed.
 
 
 
 #### extras
 
-`extras` deploy general files, for example localiastion files:
+`extras` deploy general files, for example localization files:

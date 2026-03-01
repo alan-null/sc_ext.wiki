@@ -1,7 +1,7 @@
 # Sitecore Extensions Wiki
 
 Sitecore Extensions stands for browser extension for Sitecore CMS.
-This great toolkit will make your live much easier. Productivity growth guaranteed
+This great toolkit will make your life much easier. Productivity growth guaranteed.
 
 <a name="Modules"></a>
 ### [[Modules|Modules]]
