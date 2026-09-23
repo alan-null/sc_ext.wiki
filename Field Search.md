@@ -5,6 +5,6 @@
 
 Quickly find a field or section in the Content view in Content Editor.
 
-[![Field Search demo](https://alan-null.github.io/images/posts/sc-ext-2.0.0/field_search.gif)][ref]
+[![Field Search demo](https://alan-null.github.io/blog/images/posts/sc-ext-2.0.0/field_search.gif)][ref]
 
-[ref]: https://alan-null.github.io/images/posts/sc-ext-2.0.0/field_search.gif
+[ref]: https://alan-null.github.io/blog/images/posts/sc-ext-2.0.0/field_search.gif

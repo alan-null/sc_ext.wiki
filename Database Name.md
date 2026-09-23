@@ -5,6 +5,6 @@
 
 Current database name will be displayed in the Sitecore header.
 
-[![Database Name demo](https://alan-null.github.io/images/posts/sc-ext-1.0.0/db_name.gif)][ref]
+[![Database Name demo](https://alan-null.github.io/blog/images/posts/sc-ext-1.0.0/db_name.gif)][ref]
 
-[ref]: https://alan-null.github.io/images/posts/sc-ext-1.0.0/db_name.gif
+[ref]: https://alan-null.github.io/blog/images/posts/sc-ext-1.0.0/db_name.gif

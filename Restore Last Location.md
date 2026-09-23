@@ -6,9 +6,9 @@
 Command which restores last opened item in Content Editor.
 Forget that feeling when you come back from your lunch break and the opened tab with **CE** has changed to the login screen.
 
-[![Restore Last Location demo](https://alan-null.github.io/images/posts/sc-ext-2.0.0/restore_last_opened_item.gif)][ref]
+[![Restore Last Location demo](https://alan-null.github.io/blog/images/posts/sc-ext-2.0.0/restore_last_opened_item.gif)][ref]
 
-[ref]: https://alan-null.github.io/images/posts/sc-ext-2.0.0/restore_last_opened_item.gif
+[ref]: https://alan-null.github.io/blog/images/posts/sc-ext-2.0.0/restore_last_opened_item.gif
 
 ## Launcher commands
 

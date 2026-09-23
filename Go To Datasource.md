@@ -9,6 +9,6 @@ With this extension you can navigate to a data source item. It supports followin
 * TreeList
 * MultiList
 
-[![Go To Datasource demo](https://alan-null.github.io/images/posts/sc-ext-3.0.0/goToDatasource.gif)][ref]
+[![Go To Datasource demo](https://alan-null.github.io/blog/images/posts/sc-ext-3.0.0/goToDatasource.gif)][ref]
 
-[ref]: https://alan-null.github.io/images/posts/sc-ext-3.0.0/goToDatasource.gif
+[ref]: https://alan-null.github.io/blog/images/posts/sc-ext-3.0.0/goToDatasource.gif
